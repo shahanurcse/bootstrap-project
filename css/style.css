@@ -1,0 +1,77 @@
+*{
+     font-family: "Kedebideri", sans-serif;
+}
+
+/* Navbar */
+
+.custom-navbar{
+    box-shadow: 0 2px 5px
+    rgba(0,0,0,0.1);
+}
+/* Hero section */
+.hero-container{
+    background-image: url('../images/sheba_cover01.jpg');
+    height: 450px;
+    width: auto;
+    background-size: cover;
+    background-position: center;
+
+}
+.motto{
+    font-size: 56px;
+    line-height: 64px;
+    font-weight: 600;
+}
+.input-field{
+    outline: none;
+    border: none;
+}
+/* Hero Features */
+.here-features-container{
+    margin-top: -3.5rem;
+}
+
+.features-title{
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(0,0,0,0.7);
+    text-align: justify;
+}
+/* Why Choose us */
+.why-choose-us-container{
+    background-color: #fafbfc;
+}
+.line{
+    width: 30px;
+    height: 1px;
+    background-color: #979797;
+}
+/* count */
+.count-container{
+    background-color: #d3d3d3;
+}
+/* How it works */
+.feature-list{
+    border-left: 3px solid #e8ebe0;
+
+}
+.round-div{
+    background-image: linear-gradient(135deg, #23a999 1%, #00a1ba 52%, #006597);
+    height: 50px;
+    width: 50px;
+    top: 0;
+    left: -25px;
+}
+.frature-number{
+    left: -5px;
+    top: 11px;
+}
+/* Testimonial*/
+
+/* App Download */
+.testimonial-description{
+    border-left: 10px solid #00a1ba
+}
+.app-btn{
+    background-color: #c71f66;
+}
