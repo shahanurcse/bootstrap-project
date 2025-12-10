@@ -75,3 +75,39 @@
 .app-btn{
     background-color: #c71f66;
 }
+/* contact */
+.service-request-image{
+    top: -115px;
+    right: 0;
+}
+/* Footer */
+.footer-container{
+    background-color: #d3d3d3;
+}
+.footer-font{
+font-size: 14px;
+font-weight: bold;
+}
+.bg-footer{
+    background-color: #c5c7c7;
+}
+@media (max-width:405px){
+.here-features-container{
+    margin-top: -1rem;
+}
+}
+@media (max-width:1200px){
+.service-request-image{
+    top: -85px;
+}
+}
+@media (max-width:768px){
+.service-request-image{
+    top: -65px;
+}
+}
+@media (max-width:576px){
+.service-request-image{
+    top: -60px;
+}
+}
